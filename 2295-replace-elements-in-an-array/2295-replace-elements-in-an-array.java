@@ -1,12 +1,13 @@
 class Solution {
     public int[] arrayChange(int[] nums, int[][] operations) {
-        HashMap<Integer,Integer> hm=new HashMap<>();
+        Map<Integer,Integer> hm=new HashMap<>();
         for(int i=0;i<nums.length;i++){
             hm.put(nums[i],i);
         }
-        for(int i=0;i<operations.length;i++){
-                nums[hm.get(operations[i][0])]=operations[i][1];
-                hm.put(operations[i][1],hm.get(operations[i][0]));
+        for(int[] o:operations){
+            int k=hm.get(o[0]);
+            nums[k]=o[1];
+            hm.put(o[1],k);
         }
         return nums;
     }
