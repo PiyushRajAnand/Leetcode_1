@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0011-container-with-most-water) |
+| [0016-3sum-closest](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0016-3sum-closest) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0061-rotate-list](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0061-rotate-list) |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0011-container-with-most-water) |
+| [0016-3sum-closest](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0066-plus-one) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -518,6 +520,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0049-group-anagrams) |
 | [0148-sort-list](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0148-sort-list) |
 | [0295-find-median-from-data-stream](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0295-find-median-from-data-stream) |
