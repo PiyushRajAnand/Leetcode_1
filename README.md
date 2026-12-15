@@ -494,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0509-fibonacci-number) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1025-divisor-game](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/1025-divisor-game) |
 | [1301-number-of-paths-with-max-score](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/1301-number-of-paths-with-max-score) |
 | [1406-stone-game-iii](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/1510-stone-game-iv) |
@@ -595,6 +596,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0908-smallest-range-i](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0908-smallest-range-i) |
 | [0973-k-closest-points-to-origin](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0973-k-closest-points-to-origin) |
 | [0989-add-to-array-form-of-integer](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0989-add-to-array-form-of-integer) |
+| [1025-divisor-game](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/1025-divisor-game) |
 | [1248-count-number-of-nice-subarrays](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/1248-count-number-of-nice-subarrays) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -967,6 +969,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0292-nim-game](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0292-nim-game) |
 | [0486-predict-the-winner](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0486-predict-the-winner) |
+| [1025-divisor-game](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/1025-divisor-game) |
 | [1406-stone-game-iii](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/1510-stone-game-iv) |
 | [1563-stone-game-v](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/1563-stone-game-v) |
@@ -1081,10 +1084,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/1025-divisor-game) |
 ## Impartial Game
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/1025-divisor-game) |
 ## Quicksort
 |  |
 | ------- |
