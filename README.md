@@ -234,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0525-contiguous-array) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0561-array-partition](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0561-array-partition) |
 | [0575-distribute-candies](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0575-distribute-candies) |
 | [0594-longest-harmonious-subsequence](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0594-longest-harmonious-subsequence) |
 | [0621-task-scheduler](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0621-task-scheduler) |
@@ -542,6 +543,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0455-assign-cookies) |
 | [0502-ipo](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0502-ipo) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0561-array-partition](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0561-array-partition) |
 | [0594-longest-harmonious-subsequence](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0594-longest-harmonious-subsequence) |
 | [0621-task-scheduler](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0621-task-scheduler) |
 | [0630-course-schedule-iii](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0630-course-schedule-iii) |
@@ -813,6 +815,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0316-remove-duplicate-letters) |
 | [0455-assign-cookies](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0455-assign-cookies) |
 | [0502-ipo](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0502-ipo) |
+| [0561-array-partition](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0561-array-partition) |
 | [0621-task-scheduler](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0621-task-scheduler) |
 | [0630-course-schedule-iii](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0630-course-schedule-iii) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
@@ -1126,4 +1129,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0204-count-primes) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
