@@ -207,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0016-3sum-closest) |
+| [0046-permutations](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0066-plus-one) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -852,6 +853,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0046-permutations](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0046-permutations) |
 | [0113-path-sum-ii](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/0257-binary-tree-paths) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/PiyushRajAnand/Leetcode_1/tree/master/3348-smallest-divisible-digit-product-ii) |
